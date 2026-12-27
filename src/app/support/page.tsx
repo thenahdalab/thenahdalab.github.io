@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/site';
 export const metadata = pageMetadata({
   title: 'Support and Contact | Nahda Lab',
   description:
-    'Get support for QuranDaily and MindfulMuslim, report an issue, or share feedback with Nahda Lab.',
+    'Get support for QuranDaily and Mindful Muslim, report an issue, or share feedback with Nahda Lab.',
   path: '/support/',
 });
 
@@ -44,7 +44,7 @@ export default function Page() {
         </Question>
       </Section>
 
-      <Section title="MindfulMuslim">
+      <Section title="Mindful Muslim">
         <Question title="Why do my prayer times differ from my mosque’s timetable?">
           <P>
             Check your location, calculation method, and Asr rule. Local mosques may use different
@@ -53,7 +53,7 @@ export default function Page() {
         </Question>
         <Question title="Why did my Fajr alarm not ring?">
           <P>
-            Ensure MindfulMuslim has permission to send notifications and schedule alarms in your
+            Ensure Mindful Muslim has permission to send notifications and schedule alarms in your
             Android settings. Check whether your device’s battery optimisation settings restrict the
             app; you may need to allow unrestricted battery usage.
           </P>
@@ -70,7 +70,7 @@ export default function Page() {
             </Link>
             ,{' '}
             <Link href="/mindfulmuslim/privacy/" className="text-navy underline">
-              MindfulMuslim
+              Mindful Muslim
             </Link>
             ) for further details.
           </P>

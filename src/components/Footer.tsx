@@ -9,7 +9,7 @@ const GROUPS = [
     ],
   },
   {
-    title: 'MindfulMuslim',
+    title: 'Mindful Muslim',
     links: [
       { href: '/mindfulmuslim/', label: 'About the app' },
       { href: '/mindfulmuslim/privacy/', label: 'Privacy policy' },

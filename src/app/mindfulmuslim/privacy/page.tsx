@@ -5,9 +5,9 @@ import { PrivacyPolicy } from '@/components/PrivacyPolicy';
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'MindfulMuslim privacy policy | Nahda Lab',
+  title: 'Mindful Muslim privacy policy | Nahda Lab',
   description:
-    'How the MindfulMuslim app uses your location, what it stores on your phone, and how to delete your data.',
+    'How the Mindful Muslim app uses your location, what it stores on your phone, and how to delete your data.',
   path: '/mindfulmuslim/privacy/',
   image: '/img/og-mindfulmuslim.png',
 });
@@ -23,9 +23,9 @@ function Permission({ name, children }: { name: string; children: ReactNode }) {
 export default function Page() {
   return (
     <PrivacyPolicy
-      app="MindfulMuslim"
+      app="Mindful Muslim"
       updated="26 December 2026"
-      summary="MindfulMuslim uses your location on your phone to work out prayer times. We never receive your location, settings or prayer marks. Your phone’s own place lookup is used to find the name of your city."
+      summary="Mindful Muslim uses your location on your phone to work out prayer times. We never receive your location, settings or prayer marks. Your phone’s own place lookup is used to find the name of your city."
     >
       <Section title="Location">
         <P>
@@ -72,7 +72,7 @@ export default function Page() {
       </Section>
       <Section title="What the app does not do">
         <P>
-          MindfulMuslim has no accounts, ads, analytics or tracking. We do not sell or share your
+          Mindful Muslim has no accounts, ads, analytics or tracking. We do not sell or share your
           data.
         </P>
       </Section>

@@ -32,15 +32,15 @@ const word = {
 };
 const today = {
   src: '/img/mindfulmuslim-today.webp',
-  alt: 'MindfulMuslim Today screen with Maghrib in 43 minutes and the five prayer times',
+  alt: 'Mindful Muslim Today screen with Maghrib in 43 minutes and the five prayer times',
 };
 const fajr = {
   src: '/img/mindfulmuslim-fajr.webp',
-  alt: 'MindfulMuslim Fajr alarm set 10 minutes before Fajr begins',
+  alt: 'Mindful Muslim Fajr alarm set 10 minutes before Fajr begins',
 };
 const reminders = {
   src: '/img/mindfulmuslim-reminders.webp',
-  alt: 'MindfulMuslim reminder settings for each prayer',
+  alt: 'Mindful Muslim reminder settings for each prayer',
 };
 
 export const quranDaily: Product = {
@@ -104,9 +104,9 @@ export const quranDaily: Product = {
 
 export const mindfulMuslim: Product = {
   id: 'mindfulmuslim',
-  name: 'MindfulMuslim',
+  name: 'Mindful Muslim',
   path: '/mindfulmuslim/',
-  metaTitle: 'MindfulMuslim | Adaptive Salah Alarms & Reminders',
+  metaTitle: 'Mindful Muslim | Adaptive Salah Alarms & Reminders',
   metaDescription:
     'Stay mindful and pray on time with adaptive reminders before each prayer begins and ends, plus a Fajr alarm that adjusts with daily prayer times.',
   category: 'LifestyleApplication',
@@ -117,7 +117,7 @@ export const mindfulMuslim: Product = {
   },
   heading: 'Stay mindful. Pray on time.',
   intro:
-    'An adaptive Salah reminder that automatically aligns your alerts with changing prayer times. Set personalised reminders before each prayer begins and before its time ends, and let MindfulMuslim adjust them throughout the year.',
+    'An adaptive Salah reminder that automatically aligns your alerts with changing prayer times. Set personalised reminders before each prayer begins and before its time ends, and let Mindful Muslim adjust them throughout the year.',
   shots: [today, fajr],
   features: [
     {
