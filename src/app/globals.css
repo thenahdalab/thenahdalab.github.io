@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+
+  --color-navy: #10264d;
+  --color-orange: #ff7a3d;
+  --color-mist: #c9d3e6;
+  --color-haze: #a9b8d4;
+  --color-ink: #3d4c69;
+  --color-slate: #53617c;
+  --color-line: #e3e7ee;
+
+  --color-teal: #12333a;
+  --color-teal-soft: #c9dbd8;
+  --color-teal-pale: #eaf1ef;
+  --color-sand: #f4be82;
+
+  --color-night: #0f2233;
+  --color-night-soft: #33485a;
+  --color-sky: #c9dae6;
+  --color-sky-pale: #e9f0f5;
+
+  --shadow-phone: 0 24px 48px rgb(8 20 44 / 0.28);
+
+  --animate-rise: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+
+  @keyframes rise {
+    from {
+      transform: translateY(90px);
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-orange);
+    outline-offset: 4px;
+  }
+}
+
+/* The space at both sides of every section. */
+@utility gutter {
+  padding-inline: max(5vw, 20px);
+}
+
+@utility wrap {
+  margin-inline: auto;
+  max-width: 1160px;
+}
+
+@utility title {
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.06;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+@utility pill {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  border-radius: 26px;
+  padding-inline: 28px;
+  font-weight: 600;
+}
+
+@utility underlined {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.24em;
+}
