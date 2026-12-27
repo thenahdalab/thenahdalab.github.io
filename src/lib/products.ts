@@ -84,11 +84,11 @@ export const quranDaily: Product = {
     },
     {
       title: 'Quran recitation',
-      text: 'Listen to six reciters. Download a surah once to enable offline playback.',
+      text: 'Listen to six reciters, and choose to keep recitations on your phone for offline playback.',
     },
     {
       title: 'Word-level exploration',
-      text: 'Tap a word to discover its English meaning and hear its pronunciation. An internet connection is required.',
+      text: 'Tap a word to discover its English meaning and hear its pronunciation. Meanings are available offline after the first download.',
     },
     {
       title: 'Tajweed guidance',

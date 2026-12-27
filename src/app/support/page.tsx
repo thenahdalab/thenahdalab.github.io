@@ -37,9 +37,10 @@ export default function Page() {
         </Question>
         <Question title="Which features require an internet connection?">
           <P>
-            Quran reading is available offline. Word meanings and pronunciation require an internet
-            connection. Recitation requires a connection for the initial surah download and is
-            available offline afterward.
+            Quran reading is available offline. Word meanings are downloaded when you first open the
+            app and are available offline afterward. Hearing a word’s pronunciation requires an
+            internet connection. Recitation requires a connection unless you have turned on “Keep
+            recitations for offline” under Reciter and have already played the surah.
           </P>
         </Question>
       </Section>

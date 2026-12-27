@@ -6,6 +6,7 @@ const GROUPS = [
     links: [
       { href: '/qurandaily/', label: 'About the app' },
       { href: '/qurandaily/privacy/', label: 'Privacy policy' },
+      { href: '/qurandaily/terms/', label: 'Terms of use' },
     ],
   },
   {

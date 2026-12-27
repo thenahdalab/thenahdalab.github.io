@@ -11,6 +11,7 @@ const PATHS = [
   '/mindfulmuslim/',
   '/support/',
   '/qurandaily/privacy/',
+  '/qurandaily/terms/',
   '/mindfulmuslim/privacy/',
 ];
 
