@@ -4,9 +4,9 @@ import { Article, EmailLink, Lead, P, Question, Section } from '@/components/Art
 import { pageMetadata } from '@/lib/site';
 
 export const metadata = pageMetadata({
-  title: 'Support and contact | Nahda Lab',
+  title: 'Support and Contact | Nahda Lab',
   description:
-    'Get help with QuranDaily and MindfulMuslim, report an error in the Quran text, or contact Nahda Lab by email.',
+    'Get support for QuranDaily and MindfulMuslim, report an issue, or share feedback with Nahda Lab.',
   path: '/support/',
 });
 
@@ -14,69 +14,71 @@ export default function Page() {
   return (
     <Article title="Support and contact">
       <Lead>
-        For product support, feedback or business enquiries, email <EmailLink />.
+        For assistance with our products, feedback, or general enquiries, contact us at{' '}
+        <EmailLink />.
       </Lead>
       <p className="mt-3 max-w-[60ch] text-ink">
-        When reporting a problem, please include the app name, your phone model, your Android
-        version and a short description. Please do not send passwords or other private details.
+        When reporting an issue, please include the app name, phone model, Android version, and a
+        brief description of the problem. Do not share passwords or sensitive personal information.
       </p>
 
       <Section title="QuranDaily">
         <Question title="How do I report an error in the Quran text?">
           <P>
-            Please email us the surah name, the ayah number and, if possible, a screenshot. We give
-            these reports the highest priority.
+            Please email the surah name, ayah number, and a screenshot if available. Reports
+            concerning Quranic text accuracy receive our highest priority.
           </P>
         </Question>
-        <Question title="Where are my saved ayahs?">
+        <Question title="Where can I find my bookmarked passages?">
           <P>
-            Open Saved at the bottom of the screen. Saved ranges live only on your phone, so
-            uninstalling the app or clearing its data removes them.
+            Open the Saved section to access your bookmarked ayah ranges. Bookmarks are stored
+            locally on your device and will be removed if you uninstall the app or clear its data.
           </P>
         </Question>
-        <Question title="What needs the internet?">
+        <Question title="Which features require an internet connection?">
           <P>
-            Reading works offline. Word meanings and their pronunciation need a connection each
-            time. Recitation needs one only the first time you play a surah.
+            Quran reading is available offline. Word meanings and pronunciation require an internet
+            connection. Recitation requires a connection for the initial surah download and is
+            available offline afterward.
           </P>
         </Question>
       </Section>
 
       <Section title="MindfulMuslim">
-        <Question title="Why do the times differ from my mosque’s?">
+        <Question title="Why do my prayer times differ from my mosque’s timetable?">
           <P>
-            Check your location, calculation method and Asr rule first. Mosques can also set their
-            own timetable, so a small difference is normal. Follow your mosque if you’re unsure.
+            Check your location, calculation method, and Asr rule. Local mosques may use different
+            timetable conventions. Follow your mosque’s guidance if you are unsure.
           </P>
         </Question>
-        <Question title="Why didn’t my Fajr alarm ring?">
+        <Question title="Why did my Fajr alarm not ring?">
           <P>
-            In your phone’s settings, make sure MindfulMuslim may send notifications and set alarms.
-            Some phones also stop apps to save battery, so set the app’s battery use to
-            Unrestricted.
+            Ensure MindfulMuslim has permission to send notifications and schedule alarms in your
+            Android settings. Check whether your device’s battery optimisation settings restrict the
+            app; you may need to allow unrestricted battery usage.
           </P>
         </Question>
       </Section>
 
-      <Section title="Your data">
-        <Question title="How do I delete my data?">
+      <Section title="Privacy and data">
+        <Question title="How can I delete my app data?">
           <P>
-            Both apps keep your data on your phone. Uninstall the app, or clear its data in your
-            phone’s Settings. The full details are in the{' '}
+            Both apps store personal app data on your device. To remove it, uninstall the app or
+            clear its data in your device settings. Refer to each app’s privacy policy (
             <Link href="/qurandaily/privacy/" className="text-navy underline">
               QuranDaily
-            </Link>{' '}
-            and{' '}
+            </Link>
+            ,{' '}
             <Link href="/mindfulmuslim/privacy/" className="text-navy underline">
               MindfulMuslim
-            </Link>{' '}
-            privacy policies.
+            </Link>
+            ) for further details.
           </P>
         </Question>
-        <Question title="Does this website collect anything?">
+        <Question title="Does this website collect visitor data?">
           <P>
-            It has no cookies, analytics or forms. It’s hosted on GitHub Pages, and GitHub may log
-            visitors’ IP addresses for security.
+            This website does not use cookies, analytics, or contact forms. It is hosted on GitHub
+            Pages, where GitHub may log visitors’ IP addresses for security purposes.
           </P>
         </Question>
       </Section>

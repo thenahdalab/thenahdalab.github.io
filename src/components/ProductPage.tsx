@@ -111,7 +111,7 @@ export function ProductPage({ id }: { id: ProductId }) {
             ))}
           </div>
           <p className="mt-9 text-center text-[15px] text-[#44536d]">
-            Screens show the current design and may change before release.
+            Screens reflect the current design and may change before release.
           </p>
         </section>
       </main>

@@ -10,10 +10,10 @@ import { mindfulMuslim, quranDaily } from '@/lib/products';
 import { EMAIL, pageMetadata, SITE_NAME, SITE_URL } from '@/lib/site';
 
 const description =
-  'Nahda Lab is an independent software studio. We design and develop mobile apps that are simple, private and dependable.';
+  'Nahda Lab is an independent technology studio building thoughtful digital products inspired by Islamic values, with a focus on purpose, integrity, and excellence.';
 
 export const metadata = pageMetadata({
-  title: 'Nahda Lab | Thoughtful software for everyday life',
+  title: 'Nahda Lab | Technology that enlightens',
   description,
   path: '/',
 });
@@ -101,12 +101,15 @@ export default function Page() {
           <div className="wrap flex flex-wrap justify-between gap-x-10 gap-y-6">
             <div className="min-w-0 flex-[1.1_1_340px] pt-[clamp(40px,7vw,104px)] pb-[clamp(32px,7vw,112px)]">
               <h1 className="text-[clamp(42px,6.2vw,80px)] leading-none font-semibold tracking-[-0.04em] text-balance">
-                Thoughtful software for everyday life
+                Technology that enlightens.
               </h1>
-              <p className="mt-7 max-w-[42ch] text-xl leading-[1.55] text-mist">{description}</p>
+              <p className="mt-7 max-w-[42ch] text-xl leading-[1.55] text-mist">
+                Nahda Lab is an independent technology studio creating thoughtful digital products
+                inspired by Islamic values and built for modern life.
+              </p>
               <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3">
                 <a href="#products" className="pill bg-orange text-navy hover:bg-[#ff9160]">
-                  View our products
+                  Explore our products
                 </a>
                 <Link
                   href="/support/"
@@ -151,8 +154,9 @@ export default function Page() {
               <span lang="ar" dir="rtl">
                 نهضة
               </span>
-              ) is an Arabic word for awakening and renewal. We use technology to support meaningful
-              habits, <span className="text-[#6b7994]">not to compete for attention.</span>
+              ) means awakening, renewal, and progress. Guided by this spirit, we bring together
+              timeless values and modern engineering{' '}
+              <span className="text-[#6b7994]">to enrich everyday life.</span>
             </p>
           </div>
         </section>
@@ -160,8 +164,8 @@ export default function Page() {
         <section className="gutter pb-[clamp(72px,10vw,136px)]" aria-label="Our principles">
           <div className="wrap grid grid-cols-[repeat(auto-fit,minmax(min(100%,290px),1fr))] gap-5">
             <Principle
-              title="Focused"
-              text="Each product meets a clear need, without features that get in the way."
+              title="Purposeful design"
+              text="Every product begins with a meaningful need. We build intuitive experiences that make room for what matters."
               className="bg-[#eef1f6]"
               textClass="text-[#4c5b78]"
             >
@@ -176,8 +180,8 @@ export default function Page() {
               ))}
             </Principle>
             <Principle
-              title="Private"
-              text="We ask only for the data a feature needs, and keep it on the device wherever possible."
+              title="Digital integrity"
+              text="Trust is fundamental to our work. We respect user privacy, minimise data collection, and prioritise on-device processing wherever possible."
               className="bg-navy text-white"
               textClass="text-mist"
             >
@@ -213,8 +217,8 @@ export default function Page() {
               />
             </Principle>
             <Principle
-              title="Dependable"
-              text="We design for daily use, small screens and limited connectivity."
+              title="Engineering excellence"
+              text="We pursue quality through simplicity, reliability, and careful craftsmanship, building products designed for everyday use."
               className="bg-[#ffe3d5]"
               textClass="text-[#4a4e63]"
             >
@@ -236,9 +240,10 @@ export default function Page() {
         <section id="products" className="gutter pb-[clamp(72px,10vw,136px)]">
           <div className="wrap">
             <div className="flex flex-wrap items-end justify-between gap-x-12 gap-y-4">
-              <h2 className="title">Our first products</h2>
+              <h2 className="title">Our products</h2>
               <p className="max-w-[34ch] text-lg text-slate">
-                Two apps in development for Android, coming to Google Play.
+                Explore our Android apps, designed to support meaningful habits and everyday
+                worship. Coming soon to Google Play.
               </p>
             </div>
             <div className="mt-11 flex flex-col gap-6">
@@ -258,7 +263,7 @@ export default function Page() {
                     <p className={`mt-4.5 max-w-[38ch] text-lg ${soft}`}>{app.card.text}</p>
                     <div className="mt-7.5 flex flex-wrap items-center gap-x-5.5 gap-y-2.5">
                       <Link href={app.path} className={`pill ${button}`}>
-                        Learn about {app.name}
+                        Explore {app.name}
                       </Link>
                       <span className={soft}>Coming soon</span>
                     </div>
@@ -284,9 +289,10 @@ export default function Page() {
             <path d="M70 330L330 70L590 330" />
           </svg>
           <div className="relative wrap">
-            <h2 className="title">Get in touch</h2>
+            <h2 className="title">Let’s connect.</h2>
             <p className="mt-4.5 max-w-[40ch] text-xl leading-normal">
-              For support, feedback or business enquiries, write to us.
+              For product support, feedback, or collaboration opportunities, we welcome hearing from
+              you.
             </p>
             <a
               href={`mailto:${EMAIL}`}

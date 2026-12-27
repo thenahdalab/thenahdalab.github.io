@@ -16,7 +16,7 @@ const GROUPS = [
     ],
   },
   {
-    title: 'Company',
+    title: 'Studio',
     links: [
       { href: '/', label: 'Home' },
       { href: '/support/', label: 'Support and contact' },
@@ -32,7 +32,7 @@ export function Footer() {
           <div className="flex-[1_1_300px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/img/logo-light.svg" alt="Nahda Lab" width={190} height={45} />
-            <p className="mt-4.5 text-mist">Independent software studio</p>
+            <p className="mt-4.5 text-mist">Technology that enlightens.</p>
           </div>
           {GROUPS.map(({ title, links }) => (
             <div key={title} className="flex-[0_1_180px]">
