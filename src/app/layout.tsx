@@ -18,6 +18,8 @@ const figtree = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: SITE_NAME,
+  // Google Search Console: proves that the site is ours. Keep it, or the proof is lost.
+  verification: { google: 'njeH51rdJ7JU6dW0iFOp60Hdgxv6-XTSv6DjITOgsTY' },
 };
 
 export const viewport: Viewport = { themeColor: '#10264d' };
