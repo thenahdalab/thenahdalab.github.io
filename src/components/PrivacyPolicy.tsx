@@ -11,7 +11,7 @@ export function PrivacyPolicy({ app, updated, summary, children }: Props) {
       <p className="text-ink">Effective {updated}</p>
       <Lead>
         This policy covers the {app} app for Android, developed by Nahda Lab (“we”, “us”), an
-        independent software studio.
+        independent technology studio.
       </Lead>
       <p className="mt-8 border-y border-line py-5.5 text-[19px]">{summary}</p>
 
